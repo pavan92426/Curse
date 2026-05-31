@@ -1,0 +1,5 @@
+date,amount,category,item,merchant,notes,quantity
+2026-05-28,5.49,Groceries,Organic Milk,Whole Foods,weekly shop,1
+2026-05-27,12.99,Groceries,Chicken Breast,Costco,,2
+2026-05-26,4.75,Dining,Coffee,Blue Bottle,,1
+2026-05-25,45.00,Transport,Gas,Shell,,1
